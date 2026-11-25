@@ -1,0 +1,123 @@
+{
+  "request": {
+    "method": "POST",
+    "path": "/me/events",
+    "body": {
+      "subject": "Spike: weekly",
+      "start": {
+        "dateTime": "2026-11-21T09:00:00",
+        "timeZone": "Europe/Zagreb"
+      },
+      "end": {
+        "dateTime": "2026-11-21T09:30:00",
+        "timeZone": "Europe/Zagreb"
+      },
+      "recurrence": {
+        "pattern": {
+          "type": "weekly",
+          "interval": 1,
+          "daysOfWeek": [
+            "saturday"
+          ],
+          "firstDayOfWeek": "monday"
+        },
+        "range": {
+          "type": "numbered",
+          "startDate": "2026-11-21",
+          "numberOfOccurrences": 4
+        }
+      }
+    }
+  },
+  "response": {
+    "status": 201,
+    "body": {
+      "@odata.context": "fake-odatacontext-3",
+      "@odata.etag": "fake-odataetag-34",
+      "id": "fake-id-35",
+      "createdDateTime": "2026-11-20T00:19:51.3200676Z",
+      "lastModifiedDateTime": "2026-11-20T00:19:51.3927894Z",
+      "changeKey": "fake-changeKey-36",
+      "categories": [],
+      "transactionId": null,
+      "originalStartTimeZone": "Europe/Zagreb",
+      "originalEndTimeZone": "Europe/Zagreb",
+      "iCalUId": "fake-iCalUId-37",
+      "uid": "fake-iCalUId-37",
+      "reminderMinutesBeforeStart": 15,
+      "isReminderOn": true,
+      "hasAttachments": false,
+      "subject": "Spike: weekly",
+      "bodyPreview": "",
+      "importance": "normal",
+      "sensitivity": "normal",
+      "isAllDay": false,
+      "isCancelled": false,
+      "isOrganizer": true,
+      "responseRequested": true,
+      "seriesMasterId": null,
+      "showAs": "busy",
+      "type": "seriesMaster",
+      "webLink": "fake-webLink-38",
+      "onlineMeetingUrl": null,
+      "isOnlineMeeting": false,
+      "onlineMeetingProvider": "unknown",
+      "allowNewTimeProposals": true,
+      "occurrenceId": null,
+      "isDraft": false,
+      "hideAttendees": false,
+      "responseStatus": {
+        "response": "organizer",
+        "time": "0001-01-01T00:00:00Z"
+      },
+      "body": {
+        "contentType": "html",
+        "content": "<html><head><meta http-equiv=\"Content-Type\" content=\"text/html; charset=utf-8\">\r\n<meta name=\"Generator\" content=\"Microsoft Exchange Server\">\r\n<!-- converted from text -->\r\n<style><!-- .EmailQuote { margin-left: 1pt; padding-left: 4pt; border-left: #800000 2px solid; } --></style></head>\r\n<body>\r\n<font size=\"2\"><span style=\"font-size:11pt;\"><div class=\"PlainText\">&nbsp;</div></span></font>\r\n</body>\r\n</html>\r\n"
+      },
+      "start": {
+        "dateTime": "2026-11-21T09:00:00.0000000",
+        "timeZone": "Europe/Zagreb"
+      },
+      "end": {
+        "dateTime": "2026-11-21T09:30:00.0000000",
+        "timeZone": "Europe/Zagreb"
+      },
+      "location": {
+        "displayName": "",
+        "locationType": "default",
+        "uniqueIdType": "unknown",
+        "address": {},
+        "coordinates": {}
+      },
+      "locations": [],
+      "recurrence": {
+        "pattern": {
+          "type": "weekly",
+          "interval": 1,
+          "month": 0,
+          "dayOfMonth": 0,
+          "daysOfWeek": [
+            "saturday"
+          ],
+          "firstDayOfWeek": "monday",
+          "index": "first"
+        },
+        "range": {
+          "type": "numbered",
+          "startDate": "2026-11-21",
+          "endDate": "0001-01-01",
+          "recurrenceTimeZone": "Europe/Zagreb",
+          "numberOfOccurrences": 4
+        }
+      },
+      "attendees": [],
+      "organizer": {
+        "emailAddress": {
+          "name": "Alex Test",
+          "address": "alex@contoso.test"
+        }
+      },
+      "onlineMeeting": null
+    }
+  }
+}

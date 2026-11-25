@@ -1,0 +1,10 @@
+{
+  "request": {
+    "method": "DELETE",
+    "path": "/me/events/fake-id-40"
+  },
+  "response": {
+    "status": 204,
+    "body": null
+  }
+}

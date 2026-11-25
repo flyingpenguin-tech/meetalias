@@ -1,0 +1,33 @@
+{
+  "request": {
+    "method": "POST",
+    "path": "/me/calendar/getSchedule",
+    "body": {
+      "schedules": [
+        "alex@contoso.test"
+      ],
+      "startTime": {
+        "dateTime": "2026-11-21T02:19:44",
+        "timeZone": "UTC"
+      },
+      "endTime": {
+        "dateTime": "2026-11-21T05:19:44",
+        "timeZone": "UTC"
+      },
+      "availabilityViewInterval": 30
+    }
+  },
+  "response": {
+    "status": 200,
+    "body": {
+      "@odata.context": "fake-odatacontext-27",
+      "value": [
+        {
+          "scheduleId": "alex@contoso.test",
+          "availabilityView": "000000",
+          "scheduleItems": []
+        }
+      ]
+    }
+  }
+}

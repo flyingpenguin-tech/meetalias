@@ -1,0 +1,16 @@
+# Development and tests: the database only (docker compose -f docker-compose.dev.yml up -d). Running it for real: docker-compose.yml.
+services:
+  db:
+    image: postgres:17 # the dev data volume was made with this image; prod uses -alpine
+    environment:
+      POSTGRES_USER: meetings
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-meetings}
+      POSTGRES_DB: meetings
+    volumes: [dbdata:/var/lib/postgresql/data]
+    ports: ["127.0.0.1:5432:5432"]
+    healthcheck:
+      test: pg_isready -U meetings
+      interval: 2s
+    restart: unless-stopped
+
+volumes: { dbdata: {} }

@@ -1,0 +1,19 @@
+node_modules
+.next
+.env
+test-results
+playwright-report
+*.tsbuildinfo
+next-env.d.ts
+client_secret*.json
+backup.env
+# your brands and logos; the example is shared
+/config/*
+!/config/brands.example.json
+site/
+.venv-docs/
+# local only: plans and security notes, editor swap files, Claude settings
+/ai/
+*.swp
+/.claude/
+CLAUDE.local.md

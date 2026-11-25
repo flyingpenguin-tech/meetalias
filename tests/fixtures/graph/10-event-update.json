@@ -1,0 +1,110 @@
+{
+  "request": {
+    "method": "PATCH",
+    "path": "/me/events/fake-id-5",
+    "body": {
+      "start": {
+        "dateTime": "2026-11-21T01:18:52",
+        "timeZone": "UTC"
+      },
+      "end": {
+        "dateTime": "2026-11-21T02:03:52",
+        "timeZone": "UTC"
+      },
+      "subject": "Spike: invite check (moved)"
+    }
+  },
+  "response": {
+    "status": 200,
+    "body": {
+      "@odata.context": "fake-odatacontext-3",
+      "@odata.etag": "fake-odataetag-10",
+      "id": "fake-id-5",
+      "createdDateTime": "2026-11-20T00:17:39.6144278Z",
+      "lastModifiedDateTime": "2026-11-20T00:18:53.4181871Z",
+      "changeKey": "fake-changeKey-11",
+      "categories": [],
+      "transactionId": null,
+      "originalStartTimeZone": "UTC",
+      "originalEndTimeZone": "UTC",
+      "iCalUId": "fake-iCalUId-7",
+      "uid": "fake-iCalUId-7",
+      "reminderMinutesBeforeStart": 15,
+      "isReminderOn": true,
+      "hasAttachments": false,
+      "subject": "Spike: invite check (moved)",
+      "bodyPreview": "Agenda: spike\r\nMicrosoft Teams meeting\r\nJoin: https://teams.microsoft.com/l/meetup-join/fake-meeting\r\nMeeting ID: 000 000 000 000\r\nPasscode: fake\r\nHelp: https://aka.ms/JoinTeamsMeeting?omkt=en-US\r\nSystem reference: https://teams.",
+      "importance": "normal",
+      "sensitivity": "normal",
+      "isAllDay": false,
+      "isCancelled": false,
+      "isOrganizer": true,
+      "responseRequested": true,
+      "seriesMasterId": null,
+      "showAs": "busy",
+      "type": "singleInstance",
+      "webLink": "fake-webLink-8",
+      "onlineMeetingUrl": null,
+      "isOnlineMeeting": true,
+      "onlineMeetingProvider": "teamsForBusiness",
+      "allowNewTimeProposals": true,
+      "occurrenceId": null,
+      "isDraft": false,
+      "hideAttendees": false,
+      "responseStatus": {
+        "response": "organizer",
+        "time": "0001-01-01T00:00:00Z"
+      },
+      "body": {
+        "contentType": "html",
+        "content": "<html><head><meta http-equiv=\"Content-Type\" content=\"text/html; charset=utf-8\">\r\n<meta name=\"Generator\" content=\"Microsoft Exchange Server\">\r\n<!-- converted from text -->\r\n<style><!-- .EmailQuote { margin-left: 1pt; padding-left: 4pt; border-left: #800000 2px solid; } --></style></head>\r\n<body>\r\n<font size=\"2\"><span style=\"font-size:11pt;\"><div class=\"PlainText\">Agenda: spike<br>\r\nMicrosoft Teams meeting<br>\r\nJoin: <a href=\"https://teams.microsoft.com/l/meetup-join/fake-meeting\">https://teams.microsoft.com/l/meetup-join/fake-meeting</a><br>\r\nMeeting ID: 000 000 000 000<br>\r\nPasscode: fake<br>\r\nHelp: <a href=\"https://aka.ms/JoinTeamsMeeting?omkt=en-US\">https://aka.ms/JoinTeamsMeeting?omkt=en-US</a><br>\r\nSystem reference: <a href=\"https://teams.microsoft.com/l/meetup-join/fake-meeting\">https://teams.microsoft.com/l/meetup-join/fake-meeting</a><br>\r\n________________________________<br>\r\n<br>\r\n________________________________<br>\r\nFor organisers<br>\r\nMeeting options: <a href=\"https://teams.microsoft.com/l/meetup-join/fake-meeting\">https://teams.microsoft.com/l/meetup-join/fake-meeting</a><br>\r\n</div></span></font>\r\n</body>\r\n</html>\r\n"
+      },
+      "start": {
+        "dateTime": "2026-11-21T01:18:52.0000000",
+        "timeZone": "UTC"
+      },
+      "end": {
+        "dateTime": "2026-11-21T02:03:52.0000000",
+        "timeZone": "UTC"
+      },
+      "location": {
+        "displayName": "Microsoft Teams Meeting",
+        "locationType": "default",
+        "uniqueId": "Microsoft Teams Meeting",
+        "uniqueIdType": "private"
+      },
+      "locations": [
+        {
+          "displayName": "Microsoft Teams Meeting",
+          "locationType": "default",
+          "uniqueId": "Microsoft Teams Meeting",
+          "uniqueIdType": "private",
+          "addedBy": ""
+        }
+      ],
+      "recurrence": null,
+      "attendees": [
+        {
+          "type": "required",
+          "status": {
+            "response": "none",
+            "time": "0001-01-01T00:00:00Z"
+          },
+          "emailAddress": {
+            "name": "person3@example.test",
+            "address": "person3@example.test"
+          }
+        }
+      ],
+      "organizer": {
+        "emailAddress": {
+          "name": "Alex Test",
+          "address": "alex@contoso.test"
+        }
+      },
+      "onlineMeeting": {
+        "joinUrl": "https://teams.microsoft.com/l/meetup-join/fake-joinUrl-9"
+      }
+    }
+  }
+}

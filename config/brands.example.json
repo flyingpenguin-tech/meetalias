@@ -1,0 +1,13 @@
+[
+  {
+    "key": "acme",
+    "name": "Acme",
+    "url": "https://meet.acme.example",
+    "color": "#3776f5",
+    "logo": null,
+    "icon": null,
+    "senderDomain": null,
+    "noReply": null,
+    "owner": null
+  }
+]

@@ -1,0 +1,18 @@
+{
+  "request": {
+    "url": "https://login.microsoftonline.com/00000000-0000-0000-0000-000000000001/oauth2/v2.0/token",
+    "grant_type": "authorization_code"
+  },
+  "response": {
+    "status": 200,
+    "body": {
+      "token_type": "Bearer",
+      "scope": "Calendars.ReadWrite email Mail.Send openid profile User.Read",
+      "expires_in": 4730,
+      "ext_expires_in": 4730,
+      "access_token": "fake-access_token",
+      "refresh_token": "fake-refresh_token",
+      "id_token": "fake-id_token"
+    }
+  }
+}

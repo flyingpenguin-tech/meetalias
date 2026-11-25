@@ -1,0 +1,110 @@
+{
+  "login.idTokenClaims": [
+    "aud",
+    "email",
+    "exp",
+    "iat",
+    "iss",
+    "name",
+    "nbf",
+    "oid",
+    "preferred_username",
+    "rh",
+    "sid",
+    "sub",
+    "tid",
+    "uti",
+    "ver"
+  ],
+  "login.tenantMatches": true,
+  "login.grantedScopes": "Calendars.ReadWrite email Mail.Send openid profile User.Read",
+  "login.gotRefreshToken": true,
+  "me.userType": "Member",
+  "me.aliasCount": 2,
+  "me.photoStatus": 404,
+  "refresh.rotatesEachTime": true,
+  "refresh.oldTokenStillWorks": true,
+  "event.hasJoinUrl": true,
+  "event.hasICalUId": true,
+  "manual.invite": "yes",
+  "update.joinUrlStable": true,
+  "manual.update": "yes",
+  "cancel.readBack": "404",
+  "manual.cancel": "no",
+  "read.fields": [
+    "@odata.context",
+    "@odata.etag",
+    "calendar@odata.associationLink",
+    "calendar@odata.navigationLink",
+    "end",
+    "iCalUId",
+    "id",
+    "isCancelled",
+    "recurrence",
+    "start",
+    "subject",
+    "type"
+  ],
+  "read.deletedStatus": 404,
+  "freebusy.items": [],
+  "series.readBack": {
+    "daily": {
+      "pattern": {
+        "type": "daily",
+        "interval": 1,
+        "month": 0,
+        "dayOfMonth": 0,
+        "firstDayOfWeek": "sunday",
+        "index": "first"
+      },
+      "range": {
+        "type": "numbered",
+        "startDate": "2026-11-21",
+        "endDate": "0001-01-01",
+        "recurrenceTimeZone": "Central European Standard Time",
+        "numberOfOccurrences": 4
+      }
+    },
+    "weekly": {
+      "pattern": {
+        "type": "weekly",
+        "interval": 1,
+        "month": 0,
+        "dayOfMonth": 0,
+        "daysOfWeek": [
+          "saturday"
+        ],
+        "firstDayOfWeek": "monday",
+        "index": "first"
+      },
+      "range": {
+        "type": "numbered",
+        "startDate": "2026-11-21",
+        "endDate": "0001-01-01",
+        "recurrenceTimeZone": "Central European Standard Time",
+        "numberOfOccurrences": 4
+      }
+    },
+    "biweekly": {
+      "pattern": {
+        "type": "weekly",
+        "interval": 2,
+        "month": 0,
+        "dayOfMonth": 0,
+        "daysOfWeek": [
+          "saturday"
+        ],
+        "firstDayOfWeek": "monday",
+        "index": "first"
+      },
+      "range": {
+        "type": "numbered",
+        "startDate": "2026-11-21",
+        "endDate": "0001-01-01",
+        "recurrenceTimeZone": "Central European Standard Time",
+        "numberOfOccurrences": 4
+      }
+    }
+  },
+  "mail.primary": "accepted"
+}

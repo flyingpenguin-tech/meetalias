@@ -1,0 +1,37 @@
+[
+  {
+    "key": "hooli",
+    "name": "Hooli",
+    "color": "#3776f5",
+    "logo": null,
+    "icon": null,
+    "senderDomain": null,
+    "owner": null,
+    "url": "http://localhost:3100"
+  },
+  {
+    "key": "northwind",
+    "name": "Northwind",
+    "color": "#0e7490",
+    "logo": {
+      "file": "logo.png",
+      "width": 1,
+      "height": 1,
+      "wordmark": true
+    },
+    "icon": null,
+    "senderDomain": "northwind.test",
+    "owner": null,
+    "url": "http://northwind.localhost:3100"
+  },
+  {
+    "key": "personal",
+    "name": "Mira Novak",
+    "color": "#4f46e5",
+    "logo": null,
+    "icon": null,
+    "senderDomain": null,
+    "owner": "admin@hooli.test",
+    "url": "http://personal.localhost:3100"
+  }
+]

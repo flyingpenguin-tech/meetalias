@@ -1,0 +1,21 @@
+{
+  "request": {
+    "method": "GET",
+    "path": "/me?$select=id,displayName,mail,userPrincipalName,userType,proxyAddresses"
+  },
+  "response": {
+    "status": 200,
+    "body": {
+      "@odata.context": "fake-odatacontext-1",
+      "id": "fake-id-2",
+      "displayName": "Alex Test",
+      "mail": "alex@contoso.test",
+      "userPrincipalName": "alex@contoso.test",
+      "userType": "Member",
+      "proxyAddresses": [
+        "smtp:person1@example.test",
+        "SMTP:alex@contoso.test"
+      ]
+    }
+  }
+}

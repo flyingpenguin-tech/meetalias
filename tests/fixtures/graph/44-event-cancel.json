@@ -1,0 +1,13 @@
+{
+  "request": {
+    "method": "POST",
+    "path": "/me/events/fake-exchangeId-64",
+    "body": {
+      "comment": "Spike: cancelled on purpose"
+    }
+  },
+  "response": {
+    "status": 202,
+    "body": null
+  }
+}

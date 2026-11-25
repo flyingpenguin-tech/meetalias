@@ -1,0 +1,16 @@
+name: Feature idea
+description: Suggest something MeetAlias should do.
+labels: [idea]
+body:
+  - type: markdown
+    attributes:
+      value: "MeetAlias is small on purpose. Ideas that keep it simple for a small team are the most likely to land."
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem does it solve for you?
+    validations: { required: true }
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would you like to happen?

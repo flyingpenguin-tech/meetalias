@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Documentation
+    url: https://meetalias.com/docs/
+    about: Install, configuration and troubleshooting guides.
+  - name: Hosted MeetAlias
+    url: https://meetalias.com/#pricing
+    about: Questions about having Flying Penguin host it for you.

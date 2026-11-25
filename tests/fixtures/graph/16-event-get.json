@@ -1,0 +1,29 @@
+{
+  "request": {
+    "method": "GET",
+    "path": "/me/events/fake-id-15?$select=id,subject,start,end,isCancelled,recurrence,type,iCalUId"
+  },
+  "response": {
+    "status": 200,
+    "body": {
+      "@odata.context": "fake-odatacontext-19",
+      "@odata.etag": "fake-odataetag-14",
+      "id": "fake-id-15",
+      "iCalUId": "fake-iCalUId-17",
+      "subject": "Spike: read back",
+      "isCancelled": false,
+      "type": "singleInstance",
+      "start": {
+        "dateTime": "2026-11-21T02:19:36.0000000",
+        "timeZone": "UTC"
+      },
+      "end": {
+        "dateTime": "2026-11-21T02:49:36.0000000",
+        "timeZone": "UTC"
+      },
+      "recurrence": null,
+      "calendar@odata.associationLink": "https://graph.microsoft.com/v1.0/users('00000000-0000-0000-0000-000000000003')/calendars('fake-exchangeId-20')/$ref",
+      "calendar@odata.navigationLink": "https://graph.microsoft.com/v1.0/users('00000000-0000-0000-0000-000000000003')/calendars('fake-exchangeId-20')"
+    }
+  }
+}

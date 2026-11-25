@@ -1,0 +1,33 @@
+[
+  {
+    "key": "hooli",
+    "name": "Hooli",
+    "color": "#3776f5",
+    "logo": null,
+    "icon": null,
+    "senderDomain": null,
+    "owner": null,
+    "url": "https://meet.example.test"
+  },
+  {
+    "key": "northwind",
+    "name": "Northwind",
+    "color": "#0e7490",
+    "logo": null,
+    "icon": null,
+    "senderDomain": "northwind.test",
+    "noReply": "no-reply@northwind.test",
+    "owner": null,
+    "url": "https://meet.northwind.test"
+  },
+  {
+    "key": "personal",
+    "name": "Mira Novak",
+    "color": "#4f46e5",
+    "logo": null,
+    "icon": null,
+    "senderDomain": null,
+    "owner": "mira@hooli.test",
+    "url": "https://meet.personal.test"
+  }
+]

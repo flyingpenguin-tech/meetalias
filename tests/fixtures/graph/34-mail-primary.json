@@ -1,0 +1,11 @@
+{
+  "request": {
+    "method": "POST",
+    "path": "/me/sendMail",
+    "body": "<raw MIME, base64>"
+  },
+  "response": {
+    "status": 202,
+    "body": null
+  }
+}

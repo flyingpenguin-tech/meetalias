@@ -1,0 +1,27 @@
+{
+  "request": {
+    "method": "GET",
+    "path": "/me/events/fake-id-57"
+  },
+  "response": {
+    "status": 404,
+    "body": {
+      "error": {
+        "code": "ErrorItemNotFound",
+        "message": "The specified object was not found in the store.",
+        "innererror": {
+          "message": "An item with the specified id 'fake-exchangeId-65' wasn't found in the store.",
+          "type": "Microsoft.Exchange.Data.StoreObjects.ObjectNotFoundException",
+          "internalexception": {
+            "message": "The process failed to get the correct properties.",
+            "type": "Microsoft.Exchange.Data.StoreObjects.ObjectNotFoundException",
+            "internalexception": {
+              "message": "MapiExceptionNotFound: GetPropertiesSpecific operation has failed (hr=0x8004010f, ec=-2147221233)\n1.84300:01000000, 1.84300:03000000, 1.84300:07000000, 1.116652:78060000, 1.81836:CE010000, 0.117068:A4000000, 1.79180:03000000, 1.79180:FA000000, 255.73100:14000000, 0.38698:01000000, 1.41134:86000000, 1.98628:00000000, 1.41134:86000000, 1.98628:00000000, 7.36354:010000000000010D00000000, 1.46439:0A000000, 1.115228:00000000, 0.104668:00000000, 0.34102:86000000, 0.50428:00000000, 4.59416:0F010480, 7.38536:010000000000010D86000000, 7.47098:01000000000015061D000000, 8.45434:FAKEHEX, 0.104348:86000000, 5.46798:FAKEHEX, 7.51330:FA7946EF9E46DF0854203130, 5.10786:FAKEHEX, 0.39570:01040480, 1.55954:03000000, 0.40818:02000000, 1.33010:03000000, 2.54258:0F010480, 1.33010:03000000, 2.54258:0F010480, 255.79500:3363302D, 1.79180:07000000, 0.100684:65666566, 4.103244:0F010480, 1.42738:C1010000, 1.42738:C1010000, 1.52466:03000000, 0.60402:81000000, 1.52466:03000000",
+              "type": "Microsoft.Mapi.MapiExceptionNotFound"
+            }
+          }
+        }
+      }
+    }
+  }
+}

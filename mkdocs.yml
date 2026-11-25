@@ -1,0 +1,105 @@
+# Documentation, published under https://meetalias.com/docs/ from the website repo (flyingpenguin-tech/meetalias-site).
+# Preview just the docs: `pip install -r docs/requirements.txt && mkdocs serve`. See docs/development/docs.md.
+site_name: MeetAlias docs
+site_description: Simple, lightweight meeting scheduling for Google Meet and Microsoft Teams, with readable links, booking pages and client records.
+site_url: https://meetalias.com/docs/
+repo_url: https://github.com/flyingpenguin-tech/meetalias
+repo_name: flyingpenguin-tech/meetalias
+edit_uri: edit/main/docs/
+copyright: Licensed under the GNU AGPL v3.0 or later. Google, Google Meet, Google Workspace and Gmail are trademarks of Google LLC. Microsoft 365, Outlook and Microsoft Teams are trademarks of Microsoft Corporation. MeetAlias is not affiliated with or endorsed by Google or Microsoft.
+
+extra:
+  # The product name used throughout the docs. Change it here and every page follows: {{ app }}
+  app: MeetAlias
+
+theme:
+  name: material
+  language: en
+  logo: assets/logo.svg
+  favicon: assets/favicon.svg
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: custom
+      accent: custom
+      toggle: { icon: material/weather-night, name: Dark mode }
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: custom
+      accent: custom
+      toggle: { icon: material/weather-sunny, name: Light mode }
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.top
+    - navigation.footer
+    - navigation.indexes
+    - navigation.instant
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+    - content.action.edit
+    - toc.follow
+
+plugins:
+  - search
+  - macros
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - md_in_html
+  - def_list
+  - footnotes
+  - tables
+  - toc: { permalink: true }
+  - pymdownx.details
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+  - pymdownx.tabbed: { alternate_style: true }
+  - pymdownx.highlight: { anchor_linenums: true }
+  - pymdownx.inlinehilite
+  - pymdownx.keys
+  - pymdownx.tasklist: { custom_checkbox: true }
+  - pymdownx.emoji:
+      emoji_index: !!python/name:material.extensions.emoji.twemoji
+      emoji_generator: !!python/name:material.extensions.emoji.to_svg
+
+extra_css:
+  - stylesheets/extra.css
+
+nav:
+  - Home: index.md
+  - User guide:
+      - guide/index.md
+      - Meetings: guide/meetings.md
+      - Clients and contacts: guide/clients.md
+      - Booking pages: guide/booking-pages.md
+      - Profile: guide/profile.md
+      - Emails: guide/emails.md
+      - On your phone: guide/mobile.md
+  - Booking a meeting: booking/index.md
+  - Self-hosting:
+      - self-hosting/index.md
+      - Google Workspace setup: self-hosting/google.md
+      - Microsoft 365 setup: self-hosting/microsoft.md
+      - Install: self-hosting/install.md
+      - Configuration: self-hosting/configuration.md
+      - Sites and branding: self-hosting/brands.md
+      - Operations: self-hosting/operations.md
+      - Security: self-hosting/security.md
+      - Troubleshooting: self-hosting/troubleshooting.md
+  - Development:
+      - development/index.md
+      - Architecture: development/architecture.md
+      - Testing: development/testing.md
+      - Contributing: development/contributing.md
+      - These docs: development/docs.md
+  - FAQ: faq.md
+
+# keep the docs build tooling out of the published site
+exclude_docs: |
+  requirements.txt
