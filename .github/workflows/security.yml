@@ -17,7 +17,7 @@ jobs:
     name: Secrets (gitleaks)
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with: { fetch-depth: 0 } # every commit, not just the last
       # the CLI from its image: gitleaks-action needs a paid licence for organization repos.
       # safe.directory: the checkout belongs to the runner's user, not the container's
@@ -27,7 +27,7 @@ jobs:
     name: Dependencies (npm audit)
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - uses: actions/setup-node@v4
         with: { node-version: 22 }
       # what ships in the image; dev tools (test runners, linters) never reach a server
@@ -39,7 +39,7 @@ jobs:
     if: github.event_name == 'pull_request' && !github.event.repository.private
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - uses: actions/dependency-review-action@v4
         with: { fail-on-severity: high }
 
@@ -51,7 +51,7 @@ jobs:
       contents: read
       security-events: write
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - uses: github/codeql-action/init@v3
         with: { languages: javascript-typescript, queries: security-extended }
       - uses: github/codeql-action/analyze@v3
@@ -60,7 +60,7 @@ jobs:
     name: Docker image (Trivy)
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - run: docker build -t meetalias:scan .
       - uses: aquasecurity/trivy-action@0.28.0
         with:
