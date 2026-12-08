@@ -1,4 +1,4 @@
-FROM node:22-alpine AS build
+FROM node:26-alpine AS build
 WORKDIR /app
 COPY package*.json ./
 RUN npm ci
@@ -7,7 +7,7 @@ COPY . .
 RUN DATABASE_URL=postgres://build-only/none npm run build
 
 # Runtime: Next's standalone server and the files it traced. No npm, no dev dependencies, not root.
-FROM node:22-alpine
+FROM node:26-alpine
 # package managers aren't needed to run and carry most of the image's CVEs
 RUN rm -rf /usr/local/lib/node_modules/npm /usr/local/lib/node_modules/corepack /usr/local/bin/npm /usr/local/bin/npx /usr/local/bin/corepack /opt/yarn* /usr/local/bin/yarn /usr/local/bin/yarnpkg
 WORKDIR /app
